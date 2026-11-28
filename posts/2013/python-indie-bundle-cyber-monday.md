@@ -68,6 +68,6 @@ We support Bitcoin on Two Scoops Press!
 The Sale Ends Midnight Tonight!
 ===============================
 
-At Midnight, Pacific Standard Time, on December 2, the [Python Indie
+At Midnight, Pacific Standard Time, on December 2, 2013 the [Python Indie
 Bundle](https://www.pythonindiebundle.com) sale ends. What are you
 waiting for?
